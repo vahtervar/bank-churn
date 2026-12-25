@@ -1,0 +1,4 @@
+customer_id,credit_score,country,age,tenure,balance,products_number,credit_card,active_member,estimated_salary
+A01,652,France,32,4,0,2,1,1,78000
+A02,585,Germany,54,6,118300,1,0,0,93400
+A03,711,Spain,44,1,52150,2,0,1,63000
