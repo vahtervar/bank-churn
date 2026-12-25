@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "source": "gauravtopre/bank-customer-churn-dataset",
+  "data_version": 1,
+  "period": null,
+  "sha256": "90f6625c31bdfcb0cde3b94c4f3004e43795e382921d0a5be67c4bd490b38818",
+  "seed": 42,
+  "train": 8000,
+  "test": 2000,
+  "features": [
+    "credit_score",
+    "age",
+    "tenure",
+    "balance",
+    "products_number",
+    "credit_card",
+    "active_member",
+    "estimated_salary",
+    "country"
+  ],
+  "python": "3.12.10",
+  "selection": {
+    "name": "forest_None",
+    "threshold": 0.5,
+    "eligible": true
+  },
+  "packages": {
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "joblib": "1.6.0"
+  },
+  "metrics": {
+    "precision": 0.6013667425968109,
+    "recall": 0.6486486486486487,
+    "f1": 0.624113475177305,
+    "roc_auc": 0.8514076480178175,
+    "ap": 0.6947115192109603,
+    "contacts": 0.2195
+  },
+  "confusion": {
+    "tn": 1418,
+    "fp": 175,
+    "fn": 143,
+    "tp": 264
+  },
+  "passed": true
+}

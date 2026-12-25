@@ -1,0 +1,13 @@
+,type,missing,missing_pct,unique,min,max
+active_member,int64,0,0.0,2,0.0,1.0
+age,int64,0,0.0,70,18.0,92.0
+balance,float64,0,0.0,6382,0.0,250898.09
+churn,int64,0,0.0,2,0.0,1.0
+country,object,0,0.0,3,,
+credit_card,int64,0,0.0,2,0.0,1.0
+credit_score,int64,0,0.0,460,350.0,850.0
+customer_id,int64,0,0.0,10000,15565701.0,15815690.0
+estimated_salary,float64,0,0.0,9999,11.58,199992.48
+gender,object,0,0.0,2,,
+products_number,int64,0,0.0,4,1.0,4.0
+tenure,int64,0,0.0,11,0.0,10.0
